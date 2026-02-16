@@ -1130,8 +1130,8 @@ def Get_Token():
 
     #This is the Application (client) ID from the Entra App registrations overview page.
     app_name = ""
-    client_id = "e466ee08-daf6-4281-a42f-80f0476422c3" 
-    client_secret = "DuZ8Q~pd4RX1kJXTjTwhsPNn.2ETsDrn3-skWaCt" 
+    client_id = ""  #to change
+    client_secret = "" #to change 
 
     token_url = f"https://login.microsoftonline.com/{tenant_id}/oauth2/v2.0/token"
 
